@@ -12,3 +12,12 @@ training text were taken from  [U Nongsain Hima e-newspaper archives](https://ww
 eval text is from the same source and hence CER = 0.08% is achieved.
 
 ## UNLV test reports ##
+
+![UNLV-test-reports-image](https://github.com/udaycruise2903/khasi-ocr/blob/kha_fastv1.0/test/langtests/reports/kha-unlv-test%20-%20Sheet1-cropped.png)
+[image testsets](https://github.com/udaycruise2903/imgtestsets-kha)
+
+dictionary testset contains pages of high number of diacritical characters. 
+textbooks testset contains images of 12th Grade textbook which has moderate number of diacrities.
+groundtruth of these testsets were generated using latin.trianeddata(best model). Hence accuracy is >97% for best_latin in UNLV tests 
+
+In comparision to best_latin model, kha.traineddata(fast model) delivers 95.7% character accuracy. This model can recognise standard khasi in mainstream literature genres
